@@ -1,0 +1,17 @@
+# Claude Code local config
+.claude/
+
+# Local dev server logs
+serve.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
