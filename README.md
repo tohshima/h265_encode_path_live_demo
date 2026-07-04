@@ -40,6 +40,22 @@ This demo prioritizes clarity over bit-exactness:
 - Intra reference-sample smoothing / boundary filtering and several syntax details are omitted.
 - The CABAC bitstream omits flush/termination, so the final few bits differ from a real stream, but bin→bit mapping and bit counts are computed correctly.
 
+## Standards & acknowledgements
+
+- The CABAC `rangeTabLps` / state-transition tables and the intra `intraPredAngle` / `invAngle`
+  values are taken from the coding standards **Rec. ITU-T H.265 | ISO/IEC 23008-2 (HEVC)**
+  (and the equivalent tables in H.264 / AVC). They are transcribed from the specifications,
+  not copied from any implementation (e.g. HM or x265).
+- The `mulberry32` PRNG is a well-known public-domain snippet. The DCT-II is a standard,
+  independently implemented algorithm.
+
+## Patent notice
+
+This project is an **educational, non-conformant visualization**, not a working HEVC codec.
+HEVC is covered by patents administered through patent pools (e.g. Access Advance, Via LA).
+A commercial, conformant implementation of HEVC technology may require a separate patent
+license. Note that patent licensing is independent of the MIT copyright license below.
+
 ## License
 
 [MIT](LICENSE) © 2026 tohshima
