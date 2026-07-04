@@ -46,6 +46,11 @@ This demo prioritizes clarity over bit-exactness:
   values are taken from the coding standards **Rec. ITU-T H.265 | ISO/IEC 23008-2 (HEVC)**
   (and the equivalent tables in H.264 / AVC). They are transcribed from the specifications,
   not copied from any implementation (e.g. HM or x265).
+  The ITU-T text is **available free of charge** from the ITU:
+  [Rec. ITU-T H.265](https://www.itu.int/rec/T-REC-H.265) — you can download and verify the
+  tables yourself. Copyright in the standard document itself remains with ITU / ISO/IEC;
+  this project reproduces only the numeric values needed to implement the coding tools, and
+  does not redistribute the specification text.
 - The `mulberry32` PRNG is a well-known public-domain snippet. The DCT-II is a standard,
   independently implemented algorithm.
 
